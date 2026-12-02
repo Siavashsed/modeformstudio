@@ -613,5 +613,40 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Finance Tips That Work When Your Fashion Income Won't Sit Still",
+    "slug": "finance-tips-for-lumpy-fashion-income",
+    "meta_description": "Practical finance tips for fashion freelancers and small-label owners: pay yourself a wage, park tax money, and build a buffer that fits lumpy income.",
+    "date": "December 02, 2026",
+    "date_iso": "2026-12-02",
+    "author": "Dominique Beaumont",
+    "image": "https://images.pexels.com/photos/4977448/pexels-photo-4977448.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "irs.gov"
+    ],
+    "posted_iso": "2026-12-02",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "New York's Fashion Act Wants Brands to Prove Their Green Claims",
+    "slug": "new-york-fashion-act-2021",
+    "meta_description": "New York's proposed Fashion Act would force big brands to map supply chains and cut emissions. Here's what it means for designers and labels in 2021.",
+    "date": "October 22, 2021",
+    "date_iso": "2021-10-22",
+    "author": "Dominique Beaumont",
+    "image": "https://images.pexels.com/photos/6461099/pexels-photo-6461099.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nysenate.gov",
+      "ellenmacarthurfoundation.org"
+    ],
+    "posted_iso": "2026-12-02",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
