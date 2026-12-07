@@ -717,5 +717,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Cash Cushion Matters More Than Your Next Booking",
+    "slug": "general-finance-tips-fashion-work",
+    "meta_description": "General finance tips for fashion freelancers: how to smooth lumpy income, set tax money aside, and stop living between invoices.",
+    "date": "December 07, 2026",
+    "date_iso": "2026-12-07",
+    "author": "Dominique Beaumont",
+    "image": "https://images.pexels.com/photos/8296970/pexels-photo-8296970.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "irs.gov"
+    ],
+    "posted_iso": "2026-12-07",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
