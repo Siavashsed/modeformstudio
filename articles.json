@@ -751,5 +751,40 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Invoice Is Not Income: Finance Tips From a Decade in Fashion",
+    "slug": "general-finance-tips-fashion-pros",
+    "meta_description": "General finance tips for fashion pros with lumpy pay: separate tax money, build a real buffer, and price your time so a slow month doesn't sink you.",
+    "date": "December 09, 2026",
+    "date_iso": "2026-12-09",
+    "author": "Dominique Beaumont",
+    "image": "https://images.pexels.com/photos/262470/pexels-photo-262470.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "irs.gov",
+      "federalreserve.gov"
+    ],
+    "posted_iso": "2026-12-09",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The EU's 2022 Textile Strategy Put Fast Fashion on a Deadline",
+    "slug": "eu-textile-strategy-2022-fashion-deadline",
+    "meta_description": "In March 2022 Brussels published its textile strategy. A look at the reaction from designers and agencies, and what it meant for fashion design.",
+    "date": "May 11, 2022",
+    "date_iso": "2022-05-11",
+    "author": "Dominique Beaumont",
+    "image": "https://images.pexels.com/photos/9853290/pexels-photo-9853290.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "environment.ec.europa.eu",
+      "ellenmacarthurfoundation.org"
+    ],
+    "posted_iso": "2026-12-09",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
