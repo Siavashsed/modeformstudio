@@ -734,5 +734,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Invoice Is Not Income Until the Tax Is Set Aside",
+    "slug": "general-finance-tips-fashion-freelancers-4",
+    "meta_description": "General finance tips from a fashion insider: set tax aside first, size your cushion to your income gaps, and pay yourself a fixed wage.",
+    "date": "December 08, 2026",
+    "date_iso": "2026-12-08",
+    "author": "Dominique Beaumont",
+    "image": "https://images.pexels.com/photos/7054417/pexels-photo-7054417.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "irs.gov",
+      "federalreserve.gov"
+    ],
+    "posted_iso": "2026-12-08",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
