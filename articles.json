@@ -821,5 +821,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Invoice Isn't Your Income, and That Gap Is Costing You",
+    "slug": "invoice-isnt-income-finance-tips",
+    "meta_description": "General finance tips for fashion freelancers: split every payment, size your buffer to your slowest month, and stop spending money that hasn't cleared.",
+    "date": "December 12, 2026",
+    "date_iso": "2026-12-12",
+    "author": "Dominique Beaumont",
+    "image": "https://images.pexels.com/photos/6694570/pexels-photo-6694570.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "irs.gov",
+      "federalreserve.gov",
+      "upwork.com"
+    ],
+    "posted_iso": "2026-12-12",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
