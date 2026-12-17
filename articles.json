@@ -873,5 +873,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Fashion Freelancers Need a Tax Account Before Anything Else",
+    "slug": "general-finance-tips-fashion-freelancers-6",
+    "meta_description": "General finance tips from a working fashion pro: split income on arrival, size your cash floor to your slowest month, and stop trusting 50/30/20.",
+    "date": "December 17, 2026",
+    "date_iso": "2026-12-17",
+    "author": "Dominique Beaumont",
+    "image": "https://images.pexels.com/photos/40468542/pexels-photo-40468542.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "irs.gov",
+      "federalreserve.gov"
+    ],
+    "posted_iso": "2026-12-17",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Levi's AI Models Answered a Diversity Question Nobody Asked Models",
+    "slug": "levis-ai-models-2023-retrospective",
+    "meta_description": "Levi's 2023 AI model test with Lalaland.ai promised more diversity and got a backlash. Here's what it meant for working models and fashion design.",
+    "date": "May 13, 2023",
+    "date_iso": "2023-05-13",
+    "author": "Dominique Beaumont",
+    "image": "https://images.pexels.com/photos/15498191/pexels-photo-15498191.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "mckinsey.com",
+      "modelalliance.org",
+      "lalaland.ai"
+    ],
+    "posted_iso": "2026-12-17",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
