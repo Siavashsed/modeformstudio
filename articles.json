@@ -926,5 +926,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your $4,200 Invoice Isn't Money Until It Clears",
+    "slug": "fashion-freelancer-pay-yourself-salary",
+    "meta_description": "General finance tips for fashion freelancers: pay yourself a salary, split each invoice for tax, and build a buffer before the slow season.",
+    "date": "December 22, 2026",
+    "date_iso": "2026-12-22",
+    "author": "Dominique Beaumont",
+    "image": "https://images.pexels.com/photos/6461088/pexels-photo-6461088.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "irs.gov",
+      "federalreserve.gov",
+      "consumerfinance.gov",
+      "fdic.gov"
+    ],
+    "posted_iso": "2026-12-22",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
