@@ -945,5 +945,43 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Skip the Latte Lecture. Good Finance Tips Start With Tax",
+    "slug": "finance-tips-start-with-tax",
+    "meta_description": "Finance tips for irregular income: split every payment for tax, pay yourself a flat salary and build a buffer before you upgrade.",
+    "date": "December 24, 2026",
+    "date_iso": "2026-12-24",
+    "author": "Dominique Beaumont",
+    "image": "https://images.pexels.com/photos/30535625/pexels-photo-30535625.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "irs.gov",
+      "federalreserve.gov"
+    ],
+    "posted_iso": "2026-12-24",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Hanifa's Invisible Models Just Showed Up Fashion's Runway Machine",
+    "slug": "hanifa-3d-runway-show-2020",
+    "meta_description": "Hanifa's 3D runway show on Instagram Live proved in May 2020 that a small label can stage fashion's most talked-about debut without a venue.",
+    "date": "November 27, 2020",
+    "date_iso": "2020-11-27",
+    "author": "Dominique Beaumont",
+    "image": "https://images.pexels.com/photos/15803843/pexels-photo-15803843.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "mckinsey.com",
+      "hanifa.co",
+      "amnesty.org",
+      "britishfashioncouncil.co.uk",
+      "clo3d.com"
+    ],
+    "posted_iso": "2026-12-24",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
