@@ -983,5 +983,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Stop Budgeting by the Month. Fashion Money Doesn't Arrive That Way",
+    "slug": "stop-budgeting-monthly-fashion-finance-tips",
+    "meta_description": "General finance tips for designers and models: split every invoice, save for tax, chase late pay and build a buffer that survives slow months.",
+    "date": "December 26, 2026",
+    "date_iso": "2026-12-26",
+    "author": "Dominique Beaumont",
+    "image": "https://images.pexels.com/photos/6963069/pexels-photo-6963069.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "irs.gov",
+      "ag.ny.gov",
+      "dol.ny.gov",
+      "federalreserve.gov"
+    ],
+    "posted_iso": "2026-12-26",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
