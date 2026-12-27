@@ -1002,5 +1002,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your $6,000 Fashion Invoice Is Really About $4,300",
+    "slug": "fashion-freelancer-money-split-rule",
+    "meta_description": "General finance tips for fashion freelancers: split every payment, save for taxes, build a slow-season buffer and chase late invoices.",
+    "date": "December 27, 2026",
+    "date_iso": "2026-12-27",
+    "author": "Dominique Beaumont",
+    "image": "https://images.pexels.com/photos/6461066/pexels-photo-6461066.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "irs.gov",
+      "federalreserve.gov",
+      "dol.ny.gov",
+      "bls.gov"
+    ],
+    "posted_iso": "2026-12-27",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
