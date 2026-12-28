@@ -1021,5 +1021,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your $4,000 Invoice Isn't Yours Until You've Split It",
+    "slug": "split-every-invoice-before-spending",
+    "meta_description": "General finance tips for designers and models with lumpy pay: split every invoice, set aside tax, and pay yourself a fixed wage.",
+    "date": "December 28, 2026",
+    "date_iso": "2026-12-28",
+    "author": "Dominique Beaumont",
+    "image": "https://images.pexels.com/photos/9850412/pexels-photo-9850412.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "bls.gov",
+      "irs.gov",
+      "federalreserve.gov"
+    ],
+    "posted_iso": "2026-12-28",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
