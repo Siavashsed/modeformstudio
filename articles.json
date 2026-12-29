@@ -1039,5 +1039,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "The 60-Day Late Invoice Should Run Your Finance Plan",
+    "slug": "60-day-late-invoice-finance-plan",
+    "meta_description": "General finance tips for fashion freelancers: build your money plan around late pay, tax dates and a 60-day cash buffer.",
+    "date": "December 29, 2026",
+    "date_iso": "2026-12-29",
+    "author": "Dominique Beaumont",
+    "image": "https://images.pexels.com/photos/36731160/pexels-photo-36731160.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "irs.gov",
+      "dol.ny.gov",
+      "nyc.gov"
+    ],
+    "posted_iso": "2026-12-29",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
