@@ -1058,5 +1058,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your $3,000 Invoice Isn't $3,000, and Budgets Won't Fix That",
+    "slug": "finance-tips-fashion-freelancers-pay-yourself",
+    "meta_description": "General finance tips for fashion freelancers: hold back tax first, pay yourself a fixed wage and chase late invoices early.",
+    "date": "December 30, 2026",
+    "date_iso": "2026-12-30",
+    "author": "Dominique Beaumont",
+    "image": "https://images.pexels.com/photos/4621660/pexels-photo-4621660.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "irs.gov",
+      "federalreserve.gov",
+      "nyc.gov"
+    ],
+    "posted_iso": "2026-12-30",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
