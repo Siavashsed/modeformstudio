@@ -1076,5 +1076,45 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your $3,000 Booking Isn't $3,000, and January 15 Knows It",
+    "slug": "fashion-freelance-finance-tips-tax-buffer",
+    "meta_description": "General finance tips for designers and models: split every payment, hold tax cash, chase late invoices and build a buffer that survives slow months.",
+    "date": "December 31, 2026",
+    "date_iso": "2026-12-31",
+    "author": "Dominique Beaumont",
+    "image": "https://images.pexels.com/photos/5196820/pexels-photo-5196820.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "irs.gov",
+      "dol.ny.gov",
+      "federalreserve.gov"
+    ],
+    "posted_iso": "2026-12-31",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "New York Just Gave Models Rights. Agencies Had Decades to Object.",
+    "slug": "new-york-fashion-workers-act-2024-2",
+    "meta_description": "New York's Fashion Workers Act, signed December 2024, gives models fiduciary protection, overtime and consent over AI replicas. Here's what changes.",
+    "date": "September 28, 2024",
+    "date_iso": "2024-09-28",
+    "author": "Dominique Beaumont",
+    "image": "https://images.pexels.com/photos/6461069/pexels-photo-6461069.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nysenate.gov",
+      "governor.ny.gov",
+      "modelalliance.org",
+      "pubmed.ncbi.nlm.nih.gov",
+      "levistrauss.com",
+      "dol.ny.gov"
+    ],
+    "posted_iso": "2026-12-31",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
