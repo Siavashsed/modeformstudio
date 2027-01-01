@@ -1116,5 +1116,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your $4,000 Invoice Is Really About $2,400. Budget Like It.",
+    "slug": "general-finance-tips-flat-salary",
+    "meta_description": "General finance tips for uneven income: pay yourself a flat salary, set tax aside first, and stop spending invoices that aren't really yours.",
+    "date": "January 01, 2027",
+    "date_iso": "2027-01-01",
+    "author": "Dominique Beaumont",
+    "image": "",
+    "outbound_links": [
+      "irs.gov",
+      "federalreserve.gov",
+      "dol.ny.gov"
+    ],
+    "posted_iso": "2027-01-01",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
